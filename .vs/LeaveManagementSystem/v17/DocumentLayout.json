@@ -1,0 +1,510 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\models\\leave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:models\\leave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\migrations\\20251227113332_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:migrations\\20251227113332_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\viewmodels\\leavevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:viewmodels\\leavevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\leave\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\leave\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\viewmodels\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:viewmodels\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Migrations\\20251227103815_AddEmployeeLeaveRelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251227103815_AddEmployeeLeaveRelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\leave\\all.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\leave\\all.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\admin\\editemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\admin\\editemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\admin\\employees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\admin\\employees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\admin\\createemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\admin\\createemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\leave\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\leave\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\leave\\myleaves.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\leave\\myleaves.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\employee\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\employee\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\employee\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\employee\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\leavemanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:leavemanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|d:\\comp sci\\semester 5\\vp\\gui\\leavemanagementsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B539FA3-DACF-4AAF-9712-441DF233B6F2}|LeaveManagementSystem.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:24:13.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:30:13.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LeaveController.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Controllers\\LeaveController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LeaveController.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Controllers\\LeaveController.cs",
+              "RelativeToolTip": "Controllers\\LeaveController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:26:07.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:46:04.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:10:01.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Leave.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Models\\Leave.cs",
+              "RelativeDocumentMoniker": "Models\\Leave.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Models\\Leave.cs",
+              "RelativeToolTip": "Models\\Leave.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:41:13.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:40:21.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAEEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:57:13.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:45:44.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251227113332_Init.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Migrations\\20251227113332_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251227113332_Init.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Migrations\\20251227113332_Init.cs",
+              "RelativeToolTip": "Migrations\\20251227113332_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T11:33:33.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LeaveVM.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\ViewModels\\LeaveVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LeaveVM.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\ViewModels\\LeaveVM.cs",
+              "RelativeToolTip": "ViewModels\\LeaveVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:24:51.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Apply.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Leave\\Apply.cshtml",
+              "RelativeDocumentMoniker": "Views\\Leave\\Apply.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Leave\\Apply.cshtml",
+              "RelativeToolTip": "Views\\Leave\\Apply.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:34:26.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LoginVM.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:16:49.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeVM.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\ViewModels\\EmployeeVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\EmployeeVM.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\ViewModels\\EmployeeVM.cs",
+              "RelativeToolTip": "ViewModels\\EmployeeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:23:03.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251227103815_AddEmployeeLeaveRelation.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Migrations\\20251227103815_AddEmployeeLeaveRelation.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251227103815_AddEmployeeLeaveRelation.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Migrations\\20251227103815_AddEmployeeLeaveRelation.cs",
+              "RelativeToolTip": "Migrations\\20251227103815_AddEmployeeLeaveRelation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T10:38:17.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "All.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Leave\\All.cshtml",
+              "RelativeDocumentMoniker": "Views\\Leave\\All.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Leave\\All.cshtml",
+              "RelativeToolTip": "Views\\Leave\\All.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAlwBAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:28:59.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T10:17:48.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Employees.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Admin\\Employees.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Employees.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Admin\\Employees.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Employees.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:28:12.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateEmployee.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Admin\\CreateEmployee.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\CreateEmployee.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Admin\\CreateEmployee.cshtml",
+              "RelativeToolTip": "Views\\Admin\\CreateEmployee.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:53:38.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EditEmployee.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Admin\\EditEmployee.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\EditEmployee.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Admin\\EditEmployee.cshtml",
+              "RelativeToolTip": "Views\\Admin\\EditEmployee.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:57:20.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Employee\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employee\\Profile.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Employee\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Employee\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:33:03.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:27:33.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditProfile.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Employee\\EditProfile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employee\\EditProfile.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Employee\\EditProfile.cshtml",
+              "RelativeToolTip": "Views\\Employee\\EditProfile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:33:43.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MyLeaves.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Leave\\MyLeaves.cshtml",
+              "RelativeDocumentMoniker": "Views\\Leave\\MyLeaves.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Leave\\MyLeaves.cshtml",
+              "RelativeToolTip": "Views\\Leave\\MyLeaves.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:35:09.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Leave\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Leave\\Edit.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Leave\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Leave\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:35:46.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAqwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:20:54.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T09:19:55.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LeaveManagementSystem.csproj",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\LeaveManagementSystem.csproj",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.csproj",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\LeaveManagementSystem.csproj",
+              "RelativeToolTip": "LeaveManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T08:41:40.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-26T08:47:10.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Comp Sci\\SEMESTER 5\\VP\\gui\\LeaveManagementSystem\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:02:58.078Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

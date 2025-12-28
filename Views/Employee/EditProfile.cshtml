@@ -1,0 +1,19 @@
+﻿@model LeaveManagementSystem.Models.EmployeeModel
+
+<h2>Edit Profile</h2>
+
+<form asp-action="EditProfile" method="post">
+    <input type="hidden" name="employeeId" value="@Model.EmployeeId" />
+
+    <div class="mb-3">
+        <label>Department</label>
+        <input name="department" class="form-control" value="@Model.Department" />
+    </div>
+
+    <div class="mb-3">
+        <label>Designation</label>
+        <input name="designation" class="form-control" value="@Model.Designation" />
+    </div>
+
+    <button class="btn btn-success">Save</button>
+</form>
